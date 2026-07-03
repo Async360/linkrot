@@ -1,0 +1,15 @@
+# Compiled binaries
+/linkrot
+/linkrot.exe
+/dist/
+
+# Go build/test artifacts
+*.test
+*.out
+*.prof
+
+# Editor/OS cruft
+.DS_Store
+.idea/
+.vscode/
+*.swp
